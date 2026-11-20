@@ -1,27 +1,8 @@
 {
-  "contactHeading": "Please contact me",
-  "socials": [
-    {
-      "label": "Blog",
-      "url": "https://ktaisei.github.io/blog/"
-    },
-    {
-      "label": "GitHub",
-      "url": "https://github.com/ktaisei"
-    },
-    {
-      "label": "Twitter",
-      "url": "https://x.com/Yasumasascience"
-    },
-    {
-      "url": "https://ktaisei.github.io/sechack365/",
-      "label": "SecHack365展示ページ"
-    }
-  ],
   "brand": "TAISEI KAWAKAMI / PORTFOLIO",
-  "contactPageTitle": "Please contact me",
-  "footerCopyright": "© 2026 TAISEI KAWAKAMI. ALL RIGHTS RESERVED.",
   "hello": "Hello",
+  "aboutHeading": "不易流行",
+  "aboutPageTitle": "Profile & Career",
   "careers": [
     {
       "period": "2026.04-PRESENT",
@@ -40,8 +21,27 @@
       "description": "Dawn"
     }
   ],
-  "aboutHeading": "不易流行",
-  "email": "mathlike.science[at]gmail.com",
+  "contactHeading": "Please contact me",
+  "contactPageTitle": "Please contact me",
   "contactDescription": "ご相談や協業のご連絡は、メールからお気軽にお送りください。\nメールを送る際には、[at]を@に変更してください。",
-  "aboutPageTitle": "Profile & Career"
+  "email": "mathlike.science[at]gmail.com  taisei[at]muse.ai",
+  "footerCopyright": "© 2026 TAISEI KAWAKAMI. ALL RIGHTS RESERVED.",
+  "socials": [
+    {
+      "label": "Blog",
+      "url": "https://ktaisei.github.io/blog/"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/ktaisei"
+    },
+    {
+      "label": "Twitter",
+      "url": "https://x.com/Yasumasascience"
+    },
+    {
+      "url": "https://ktaisei.github.io/sechack365/",
+      "label": "SecHack365展示ページ"
+    }
+  ]
 }
