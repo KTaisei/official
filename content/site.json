@@ -1,7 +1,7 @@
 {
   "brand": "TAISEI KAWAKAMI / PORTFOLIO",
   "hello": "Hello",
-  "aboutHeading": "不易流行",
+  "aboutHeading": "自己紹介",
   "aboutPageTitle": "Profile & Career",
   "careers": [
     {
@@ -23,7 +23,7 @@
   ],
   "contactHeading": "Please contact me",
   "contactPageTitle": "Please contact me",
-  "contactDescription": "ご相談や協業のご連絡は、メールからお気軽にお送りください。\nメールを送る際には、[at]を@に変更してください。",
+  "contactDescription": "ご相談や協業のご連絡などは、メールからお気軽にお送りください。\nメールを送る際には、[at]を@に変更してください。",
   "email": "mathlike.science[at]gmail.com ",
   "footerCopyright": "© 2026 TAISEI KAWAKAMI. ALL RIGHTS RESERVED.",
   "socials": [
@@ -41,7 +41,7 @@
     },
     {
       "url": "https://ktaisei.github.io/sechack365/",
-      "label": "SecHack365展示ページ"
+      "label": "SecHack365研究ページ"
     }
   ]
 }
