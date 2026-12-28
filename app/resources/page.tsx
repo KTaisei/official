@@ -1,3 +1,5 @@
+import { pageMetadata, siteName } from '../seo';
+export const metadata = pageMetadata('/resources/', '技術記事・発表資料 | ' + siteName, '川上泰正の技術記事、発表資料、ブログ、Qiita・Zennへのリンクをまとめています。');
 import presentations from '../../content/presentations.json'; import blog from '../../content/blog.json'; import qiita from '../../content/qiita.json'; import zenn from '../../content/zenn.json'; import labels from '../../content/resources.json';
 const base='/official'; type Post={title:string;date:string;url:string};
 const qiitaPosts=qiita.posts as Post[]; const zennPosts=zenn.posts as Post[];
